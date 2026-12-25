@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="440" viewBox="0 0 1200 440"
+     role="img" aria-labelledby="title desc">
+  <title id="title">Active Learning Loop and Local Markdown Archive Map</title>
+  <desc id="desc">Shows the 5 stages and 6 coaching roles of active-learning mapped to the 5 local Markdown archive files.</desc>
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#525866"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="440" rx="22" fill="#FBF9F5" stroke="#E4DFD5" stroke-width="1.5"/>
+
+  <text x="52" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+        font-size="28" font-weight="800" fill="#16181D">Active Learning Loop × Local Markdown Archive</text>
+  <text x="52" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+        font-size="19" fill="#525866">Progress lives in plain Markdown files—start a fresh chat anytime without losing state</text>
+
+  <!-- Row 1: 5 Stage Cards -->
+  <g id="stages" transform="translate(52 114)">
+    <rect x="0" y="0" width="198" height="132" rx="14" fill="#FFFFFF" stroke="#D5CFC3" stroke-width="1.5"/>
+    <text x="18" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="700" fill="#1D4ED8">01 ONBOARD</text>
+    <text x="18" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="700" fill="#16181D">Scope &amp; Map</text>
+    <text x="18" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" fill="#525866">Interviewer</text>
+    <text x="18" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" fill="#525866">Mapmaker</text>
+
+    <line x1="198" y1="66" x2="220" y2="66" stroke="#525866" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <rect x="224" y="0" width="198" height="132" rx="14" fill="#FFFFFF" stroke="#D5CFC3" stroke-width="1.5"/>
+    <text x="242" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="700" fill="#C2410C">02 GUARDRAIL</text>
+    <text x="242" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="700" fill="#16181D">Hint One Step</text>
+    <text x="242" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" fill="#525866">Explainer</text>
+    <text x="242" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" fill="#C2410C">Redo solo</text>
+
+    <line x1="422" y1="66" x2="444" y2="66" stroke="#525866" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <rect x="448" y="0" width="198" height="132" rx="14" fill="#FFFFFF" stroke="#D5CFC3" stroke-width="1.5"/>
+    <text x="466" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="700" fill="#1D4ED8">03 VERIFY</text>
+    <text x="466" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="700" fill="#16181D">Point, Don't Fix</text>
+    <text x="466" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" fill="#525866">Checker</text>
+    <text x="466" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" fill="#525866">Examiner probe</text>
+
+    <line x1="646" y1="66" x2="668" y2="66" stroke="#525866" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <rect x="672" y="0" width="198" height="132" rx="14" fill="#FFFFFF" stroke="#D5CFC3" stroke-width="1.5"/>
+    <text x="690" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="700" fill="#1D4ED8">04 EXPLAIN</text>
+    <text x="690" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="700" fill="#16181D">Closed-Book</text>
+    <text x="690" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" fill="#525866">Listener</text>
+    <text x="690" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" fill="#525866">Save on confirm</text>
+
+    <line x1="870" y1="66" x2="892" y2="66" stroke="#525866" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <rect x="896" y="0" width="200" height="132" rx="14" fill="#EFF4FF" stroke="#BFDBFE" stroke-width="1.5"/>
+    <text x="914" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="700" fill="#1D4ED8">05 SPACE OUT</text>
+    <text x="914" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="700" fill="#16181D">Cards &amp; Remind</text>
+    <text x="914" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" fill="#1D4ED8">Clerk</text>
+    <text x="914" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" fill="#525866">1→3→7→14→30d</text>
+  </g>
+
+  <g stroke="#C2410C" stroke-width="1.5" stroke-dasharray="4 4">
+    <line x1="151" y1="246" x2="151" y2="294"/>
+    <line x1="375" y1="246" x2="375" y2="294"/>
+    <line x1="599" y1="246" x2="599" y2="294"/>
+    <line x1="823" y1="246" x2="823" y2="294"/>
+    <line x1="1048" y1="246" x2="1048" y2="294"/>
+  </g>
+
+  <!-- Row 2: Archive files -->
+  <g id="archives" transform="translate(52 296)">
+    <rect x="0" y="0" width="198" height="104" rx="12" fill="#FFFFFF" stroke="#E4DFD5" stroke-width="1.5"/>
+    <text x="18" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" font-weight="700" fill="#16181D">map.md</text>
+    <text x="18" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" fill="#525866">Goal &amp; roadmap</text>
+    <text x="18" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" fill="#525866">State &amp; glossary</text>
+
+    <rect x="224" y="0" width="198" height="104" rx="12" fill="#FFFFFF" stroke="#E4DFD5" stroke-width="1.5"/>
+    <text x="242" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" font-weight="700" fill="#C2410C">mistakes.md</text>
+    <text x="242" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" fill="#525866">Errors &amp; blocks</text>
+    <text x="242" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" fill="#525866">Append-only log</text>
+
+    <rect x="448" y="0" width="198" height="104" rx="12" fill="#FFFFFF" stroke="#E4DFD5" stroke-width="1.5"/>
+    <text x="466" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" font-weight="700" fill="#1D4ED8">cards.md</text>
+    <text x="466" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" fill="#525866">Atomic flashcards</text>
+    <text x="466" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" fill="#525866">Reframed errors</text>
+
+    <rect x="672" y="0" width="198" height="104" rx="12" fill="#FFFFFF" stroke="#E4DFD5" stroke-width="1.5"/>
+    <text x="690" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" font-weight="700" fill="#16181D">notes.md</text>
+    <text x="690" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" fill="#525866">Raw recalls &amp;</text>
+    <text x="690" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" fill="#525866">clean outlines</text>
+
+    <rect x="896" y="0" width="200" height="104" rx="12" fill="#FFFFFF" stroke="#E4DFD5" stroke-width="1.5"/>
+    <text x="914" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" font-weight="700" fill="#16181D">summary.md</text>
+    <text x="914" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" fill="#525866">One-page cheat</text>
+    <text x="914" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" fill="#525866">sheet on finish</text>
+  </g>
+</svg>
